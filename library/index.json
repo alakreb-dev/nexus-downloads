@@ -2,17 +2,17 @@
  "schema": 1,
  "items": [
   {
-   "id": "SM-T505N_prog_firehose_ddr.elf-611aad2a",
-   "name": "SM-T505N_prog_firehose_ddr.elf",
+   "id": "SM-X216B_prog_firehose_ddr_bit8.elf-4ddd3b9c",
+   "name": "SM-X216B_prog_firehose_ddr_bit8.elf",
    "kind": "firehose",
-   "model": "SM-T505N",
-   "size": 637580,
-   "sha256": "611aad2ae02d73ecddcf9f24df676d767f039b66463493aa9b3f8285e27fbfc1",
-   "asset": "611aad2ae02d-SM-T505N_prog_firehose_ddr.elf",
-   "asset_id": 954425854,
-   "added": "2026-12-27T21:02:59Z",
-   "note": "the programmer this package ships for the T505N, checked whole: 17 segments, every one inside the file",
-   "check": "ELF 64-bit · ARM (machine=183) · 622.6 KB"
+   "model": "SM-X216B",
+   "size": 696548,
+   "sha256": "4ddd3b9c641080fac9ac62720cf7e25c1e3e00d15ceecce39c09ad4979c8cdc1",
+   "asset": "4ddd3b9c6410-SM-X216B_prog_firehose_ddr_bit8.elf",
+   "asset_id": 954425984,
+   "added": "2026-12-27T21:03:02Z",
+   "note": "the programmer this package ships for the X216B (bit8 revision), checked whole",
+   "check": "ELF 64-bit · ARM (machine=183) · 680.2 KB"
   }
  ]
 }
