@@ -15,17 +15,17 @@
    "check": "ELF 64-bit · ARM (machine=183) · 680.2 KB"
   },
   {
-   "id": "SM-T505N_prog_firehose_ddr.elf-611aad2a",
-   "name": "SM-T505N_prog_firehose_ddr.elf",
+   "id": "SM-T505N_prog_firehose_ddr_bit7.elf-5bee4734",
+   "name": "SM-T505N_prog_firehose_ddr_bit7.elf",
    "kind": "firehose",
    "model": "SM-T505N",
-   "size": 637580,
-   "sha256": "611aad2ae02d73ecddcf9f24df676d767f039b66463493aa9b3f8285e27fbfc1",
-   "asset": "611aad2ae02d-SM-T505N_prog_firehose_ddr.elf",
-   "asset_id": 954425854,
-   "added": "2026-12-27T21:03:22Z",
-   "note": "the programmer this package ships for the T505N, checked whole: 17 segments, every one inside the file",
-   "check": "ELF 64-bit · ARM (machine=183) · 622.6 KB"
+   "size": 648044,
+   "sha256": "5bee4734e5e92c7c0c19bc2c8f9288b397b4de67531f74c9815741f96f08c7a7",
+   "asset": "5bee4734e5e9-SM-T505N_prog_firehose_ddr_bit7.elf",
+   "asset_id": 957672732,
+   "added": "2026-12-28T10:10:00Z",
+   "note": "BIT 7, the generation his T505N reports (signer PK hash 997B2373605B5DFB), checked whole. The T500 file was rejected at Sahara by a T505N reporting that key.",
+   "check": "ELF 64-bit · ARM (machine=183) · 632.9 KB"
   }
  ]
 }
